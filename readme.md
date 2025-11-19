@@ -1,0 +1,15 @@
+# 1. CRIAR INDEX.HTML E DOCKERFILE
+![Imagem 01](img-01.png)
+# 2. BUILDAR IMAGEM CUSTOMIZADA
+![Imagem 02](img-02.png)
+# 3. CRIAR DOCKER-COMPOSE.YML COM DOIS SERVIÇOS
+![Imagem 03](img-03.png)
+# 4. SUBIR TUDO COM DOCKER COMPOSE UP
+![Imagem 04](img-04.png)
+# 5. TESTAR NOS NAVEGADORES (LOCALHOST:8080, 8081)
+![Imagem 05A](img-05a.png)
+![Imagem 05B](img-05b.png)
+# 6. EXPLORAR COMANDOS EXTRAS (LOGS, PS, EXEC)
+![Imagem 06](img-07.png)
+# 7. FINALIZAR COM DOCKER COMPOSE DOWN
+![Imagem 07](img-08.png)
